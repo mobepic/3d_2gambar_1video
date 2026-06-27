@@ -1,0 +1,13 @@
+di 1 folder sudah ada file:
+1.png
+2.png
+A_cinematic_product_reveal_ani.mp4
+
+Step By Step:
+1. menjalalankan script "name: product-launch-prompts"
+2. Template prompt 1 — Hero Product Shot (Gemini)
+3. Template prompt 2 — Exploded Parts Shot (Gemini)
+4. Template prompt 3 — Assembly Video (Gemini)
+5. Template prompt 4 — Scroll Landing Page (antigravity) -> ini pakai prompt hasil dari generate Gemini bukan dari tutorial
+    
+
